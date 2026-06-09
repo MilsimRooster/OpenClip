@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+*.zip
+outputs/
+downloads/
+build/
+dist/
+release/
+vendor/

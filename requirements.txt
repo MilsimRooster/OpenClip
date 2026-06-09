@@ -1,0 +1,11 @@
+av
+faster-whisper
+huggingface-hub
+imageio-ffmpeg
+opencv-python
+Pillow
+pygame
+pyinstaller
+pytest
+python-vlc
+yt-dlp

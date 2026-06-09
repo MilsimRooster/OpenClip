@@ -1,0 +1,34 @@
+OpenClip v1.0 - Start Here
+
+What this app does
+OpenClip helps you load an MP4 or paste a public video URL, find useful short moments, review them, trim them, and export either video clips or audio-only WAV files.
+
+Important
+- Unzip the whole OpenClip-v1.0-Windows folder before running it.
+- Open the folder and double-click OpenClip.exe.
+- Keep the _internal folder next to OpenClip.exe. The app needs it.
+- The first analysis may take longer while the speech model is prepared.
+- URL import needs internet access.
+
+Fast audio workflow
+1. Open OpenClip.exe.
+2. Click Upload File and choose an MP4, or paste a public video URL and click Import URL.
+3. Click Start.
+4. Review the clips that appear.
+5. Use Start and End on a clip if you need a tighter section, then click Apply.
+6. Uncheck Send to Resolve or click Reject for clips you do not want.
+7. Click Export Audio.
+8. Choose a folder. OpenClip creates a folder named like YourVideo_OpenClip_Audio.
+9. Use the WAV files from that folder in your editor or presentation software.
+
+Video workflow
+Use Export Clips instead of Export Audio if you want MP4 video clips.
+
+Reset
+Click Reset to clear the current file, URL, clips, review state, and outputs from the screen so you can start another video.
+
+If Windows blocks the app
+Windows may show a SmartScreen warning because this is a local unsigned app. Click More info, then Run anyway.
+
+If something fails
+Close OpenClip, reopen it, click Reset, and try again. For a very short deadline, use the tiny model for speed.
