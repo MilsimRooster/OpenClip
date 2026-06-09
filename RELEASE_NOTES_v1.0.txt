@@ -2,6 +2,11 @@ OpenClip v1.0 Release Notes
 
 Release date: 2026-06-09
 
+Download
+- Download OpenClip-v1.0-Windows.zip from the release assets.
+- Do not download Source code (zip) unless you only want the developer files.
+- After unzipping, open the OpenClip-v1.0-Windows folder and double-click OpenClip.exe.
+
 Highlights
 - Load local MP4 files.
 - Import public video URLs.

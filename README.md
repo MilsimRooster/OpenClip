@@ -12,7 +12,15 @@ Download the Windows build from the v1.0 release:
 
 [OpenClip v1.0.0 for Windows](https://github.com/MilsimRooster/OpenClip/releases/tag/v1.0.0)
 
-Unzip `OpenClip-v1.0-Windows.zip`, then double-click `OpenClip.exe`.
+On the release page, download:
+
+```text
+OpenClip-v1.0-Windows.zip
+```
+
+Do not download GitHub's automatic `Source code (zip)` file unless you are a developer. The source-code zip does not include `OpenClip.exe`.
+
+After downloading, unzip `OpenClip-v1.0-Windows.zip`, open the `OpenClip-v1.0-Windows` folder, then double-click `OpenClip.exe`.
 
 ## What It Does
 
